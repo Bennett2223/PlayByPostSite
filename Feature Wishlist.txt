@@ -22,7 +22,7 @@ TODO
 TECH DEBT
 #######################################################################################################
 Unequiping doesnt work
-
+Getting Node and MPN setup
 
 
 
