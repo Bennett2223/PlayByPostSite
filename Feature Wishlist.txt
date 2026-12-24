@@ -18,6 +18,13 @@ IN PROGRESS
 
 TODO
 ###################################################################################################################
+Refactor character inventory to items table
+- Equip flag removed
+-- body parts, world locations, etc are containers
+-- containers need to have constraints
+- Quantity only for coins, rations, etc
+- Character ID to Container ID (nesting containers: world->chest/player->item)
+
 
 TECH DEBT
 #######################################################################################################
